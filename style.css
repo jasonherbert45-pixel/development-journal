@@ -136,3 +136,112 @@ footer {
         font-size: 1.2rem;
     }
 }
+
+
+.section-description {
+    margin-bottom: 24px;
+    color: #94a9c4;
+}
+
+.theory-entry {
+    border: 1px solid #294365;
+    background: #111f32;
+    padding: 32px;
+}
+
+.theory-entry h3 {
+    font-size: 1.9rem;
+    margin-bottom: 20px;
+}
+
+.theory-entry p {
+    margin-bottom: 16px;
+}
+
+.entry-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.category {
+    color: #81b0ff;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.hypothesis {
+    background: #0c1727;
+    border-left: 3px solid #4f8cff;
+    border-radius: 6px;
+    padding: 20px;
+    margin: 24px 0;
+}
+
+.hypothesis-label {
+    display: block;
+    color: #81b0ff;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 10px;
+}
+
+.hypothesis p {
+    font-style: italic;
+    color: #dbe8fb;
+    margin-bottom: 0;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 24px 0;
+}
+
+.tags span {
+    background: #1a2d46;
+    color: #9cc2ff;
+    padding: 5px 12px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+}
+
+.entry-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    border-top: 1px solid #294365;
+    padding-top: 18px;
+    color: #8fa5c2;
+    font-size: 0.85rem;
+}
+
+.entry-footer a {
+    color: #81b0ff;
+    text-decoration: none;
+}
+
+.entry-footer a:hover {
+    color: #c8deff;
+}
+
+@media (max-width: 700px) {
+    .theory-entry {
+        padding: 20px;
+    }
+
+    .theory-entry h3 {
+        font-size: 1.5rem;
+    }
+}
+
