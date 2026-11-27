@@ -245,3 +245,9 @@ footer {
     }
 }
 
+header .work-in-progress {
+    font-size: 0.85rem;
+    color: #8ea3bf;
+    font-style: italic;
+    margin-top: 16px;
+}
