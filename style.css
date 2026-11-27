@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to bottom, #07111f, #0b1728);
+    color: #e8eef7;
+    line-height: 1.6;
+    padding: 0 24px;
+}
+
+header {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 32px 0 48px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+nav {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 48px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #8db8ff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+nav a:hover {
+    color: #c8deff;
+}
+
+header h1 {
+    font-size: 3.2rem;
+    margin-bottom: 16px;
+    color: #ffffff;
+    letter-spacing: -1px;
+}
+
+header p {
+    max-width: 700px;
+    font-size: 1.15rem;
+    color: #b7c7df;
+}
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 48px 0 80px 0;
+}
+
+section {
+    margin-bottom: 72px;
+}
+
+section h2 {
+    font-size: 2rem;
+    margin-bottom: 24px;
+    color: #ffffff;
+    border-left: 4px solid #4f8cff;
+    padding-left: 14px;
+}
+
+article {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(141, 184, 255, 0.12);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+    backdrop-filter: blur(4px);
+}
+
+article:hover {
+    transform: translateY(-3px);
+    border-color: rgba(141, 184, 255, 0.35);
+    background: rgba(255, 255, 255, 0.06);
+}
+
+time {
+    display: inline-block;
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+    color: #7fa7e6;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+article h3 {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+    color: #f5f9ff;
+}
+
+article p,
+section p {
+    color: #bfd0e6;
+    max-width: 800px;
+}
+
+footer {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 32px 0 48px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    color: #8ea3bf;
+    font-size: 0.95rem;
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 0 16px;
+    }
+
+    header h1 {
+        font-size: 2.4rem;
+    }
+
+    section h2 {
+        font-size: 1.6rem;
+    }
+
+    article h3 {
+        font-size: 1.2rem;
+    }
+}
